@@ -1,0 +1,14 @@
+# Configuración de línea de archivos
+*.pas text eol=crlf
+*.dfm text eol=crlf
+*.dpr text eol=crlf
+*.txt text eol=crlf
+*.md text eol=crlf
+*.bat text eol=crlf
+
+# Archivos binarios
+*.exe binary
+*.dll binary
+*.dcu binary
+*.sqlite binary
+*.res binary

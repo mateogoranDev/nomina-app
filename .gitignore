@@ -1,0 +1,49 @@
+# Archivos compilados
+*.exe
+*.dcu
+*.dll
+*.obj
+*.map
+*.tds
+*.ddp
+*.~*
+
+# Carpetas de compilación
+Win32/
+Win64/
+Debug/
+Release/
+__history/
+__recovery/
+Lib/
+Bin/
+
+# Archivos de configuración del IDE
+*.local
+*.identcache
+*.dsk
+*.projdata
+*.cbproj.local
+*.stat
+
+# Archivos de respaldo
+*.bak
+*.~*
+*.old
+*.orig
+
+# Base de datos (opcional - comentar si quieres incluir datos)
+*.sqlite
+*.sqlite3
+*.db
+
+# Archivos de datos (opcional - comentar si quieres incluir datos)
+*.txt
+*.dat
+
+# Archivos temporales
+*.tmp
+*.log
+*.cache
+Thumbs.db
+.DS_Store
